@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Lato:wght@400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #10142c;
+    color: #e0e0e0;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: "Cinzel", serif;
+    font-weight: 900;
+  }
+
+  .font-body {
+    font-family: "Lato", sans-serif;
+  }
+
+  .text-highlight {
+    color: #e8a03d;
+  }
+
+  .solid-card {
+    background-color: #1b2046;
+    border: 1px solid #2a305e;
+    transition: all 0.3s ease-out;
+  }
+
+  .solid-card:hover {
+    transform: translateY(-8px);
+    border-color: #e8a03d;
+  }
+}
+
+.testimonial-card {
+  background-color: #1b2046; /* Mismo azul que las otras tarjetas */
+  border: 1px solid #2a305e;
+  max-width: 350px; /* Ancho máximo para la tarjeta */
+}
+
+.legacy-nav-link {
+  transition: color 0.3s, border-color 0.3s;
+}
+.legacy-nav-link.active {
+  color: #a27b5c;
+  border-bottom-color: #a27b5c;
+}
+.legacy-timeline-item::before {
+  content: "";
+  @apply absolute top-1/2 left-[-0.625rem] -translate-y-1/2 w-5 h-5 rounded-full bg-[#DCD7C9] border-[3px] border-[#FDFBF6] transition-colors;
+}
+.legacy-timeline-item.active::before {
+  background-color: #a27b5c;
+}
+.legacy-tab.active {
+  background-color: #a27b5c;
+  color: #fdfbf6;
+}
+
+.testimonial-grid-card {
+  background-color: #1b2046;
+  border: 1px solid #2a305e;
+  transition: all 0.3s ease-out;
+}
+
+.testimonial-grid-card:hover {
+  transform: translateY(-4px);
+  border-color: #1e67c6;
+}
